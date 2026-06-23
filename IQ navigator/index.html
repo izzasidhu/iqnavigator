@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IQ Navigator - Next-Gen Live Interactive Classrooms</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Main Style Sheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Glow Elements -->
+    <div class="bg-glow bg-glow-teal"></div>
+    <div class="bg-glow bg-glow-coral"></div>
+    <div class="bg-grid"></div>
+
+    <!-- Main Container -->
+    <div class="app-container">
+        <!-- Navigation Header -->
+        <header class="app-header glass-panel">
+            <div class="logo-section">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                        <polygon points="12 2 2 7 12 12 22 7 12 2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <polyline points="2 17 12 22 22 17" stroke-linecap="round" stroke-linejoin="round"/>
+                        <polyline points="2 12 12 17 22 12" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <span class="logo-text">IQ<span class="text-gradient-coral">Navigator</span></span>
+            </div>
+
+            <nav class="nav-links">
+                <a href="#" class="nav-link active">Dashboard</a>
+                <a href="#" class="nav-link">Live Classrooms</a>
+                <a href="#" class="nav-link">Courses</a>
+                <a href="#" class="nav-link">Analytics</a>
+                <a href="#" class="nav-link">Campus Map</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="live-indicator">
+                    <span class="pulse-dot"></span>
+                    <span class="indicator-text"><span class="highlight-number">12</span> Classrooms Active</span>
+                </div>
+                <div class="profile-badge glass-panel">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&fit=crop&q=80" alt="Instructor Profile" class="avatar">
+                    <span class="profile-name">Prof. Mitchell</span>
+                    <div class="badge-tag">Host</div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Showcase Area -->
+        <main class="hero-section">
+            <!-- Left Info Panel -->
+            <div class="info-column glass-panel">
+                <div class="badge-status">
+                    <span class="badge-dot"></span>
+                    <span>LIVE INTERACTIVE STREAMING</span>
+                </div>
+                
+                <h1 class="hero-title">
+                    Live <span class="text-gradient-teal">Interactive</span><br>Classrooms
+                </h1>
+                
+                <p class="hero-description">
+                    Step into our futuristic learning environment. Experience real-time holographics, intelligent student sentiment mapping, and crystal-clear high-fidelity collaborative tools.
+                </p>
+
+                <!-- Interactive Features Grid -->
+                <div class="features-mini-grid">
+                    <div class="mini-feature glass-panel">
+                        <div class="feat-icon teal-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                                <circle cx="9" cy="7" r="4" />
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Dynamic Groups</h4>
+                            <p>Instant breakout spaces</p>
+                        </div>
+                    </div>
+                    
+                    <div class="mini-feature glass-panel">
+                        <div class="feat-icon coral-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21.21 15.89A10 10 0 1 1 8 2.83" />
+                                <path d="M22 12A10 10 0 0 0 12 2v10z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Smart Tracking</h4>
+                            <p>Real-time analytics</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Call to Action Section -->
+                <div class="cta-container">
+                    <button class="btn btn-primary btn-glow" id="btnJoinClass">
+                        <span>Join Live Class</span>
+                        <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </button>
+                    
+                    <button class="btn btn-secondary">
+                        <span>Explore Curriculum</span>
+                    </button>
+                </div>
+
+                <!-- Beautiful Contact Badge -->
+                <div class="contact-badge glass-panel">
+                    <div class="badge-icon-wrap">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                            <circle cx="12" cy="10" r="3" />
+                        </svg>
+                    </div>
+                    <div class="badge-content">
+                        <span class="badge-label">Campus & support hot-line</span>
+                        <p class="badge-text">Campus: New Warburton, Gujranwala | Call: +92 55 9876543</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Visual Display (Virtual Student Space with Floating Widgets) -->
+            <div class="visual-column">
+                <div class="image-frame-container glass-panel">
+                    <!-- Central Virtual Classroom Image -->
+                    <img src="assets/virtual_classroom.png" alt="Virtual students engaging with an instructor" class="central-hero-image">
+                    
+                    <!-- Floating Widget 1: Live Interactive Engagement Chart -->
+                    <div class="floating-widget widget-chart glass-panel" id="widgetChart">
+                        <div class="widget-header">
+                            <div class="widget-title">
+                                <span class="widget-dot green-dot"></span>
+                                <span>Engagement Index</span>
+                            </div>
+                            <span class="widget-val" id="chartValue">94.8%</span>
+                        </div>
+                        <div class="chart-container">
+                            <svg class="live-chart-svg" viewBox="0 0 200 80">
+                                <defs>
+                                    <linearGradient id="chartGradient" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.4"/>
+                                        <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+                                    </linearGradient>
+                                </defs>
+                                <path class="chart-path-fill" d="M 0 80 Q 25 50 50 65 T 100 35 T 150 45 T 200 20 L 200 80 Z"></path>
+                                <path class="chart-path-line" d="M 0 80 Q 25 50 50 65 T 100 35 T 150 45 T 200 20"></path>
+                                <!-- Interactive dynamic cursor dot -->
+                                <circle class="chart-cursor" cx="200" cy="20" r="4"></circle>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- Floating Widget 2: Course Progress & Active Lesson -->
+                    <div class="floating-widget widget-progress glass-panel" id="widgetProgress">
+                        <div class="progress-radial-container">
+                            <svg class="progress-ring-svg" viewBox="0 0 36 36">
+                                <path class="ring-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                                <path class="ring-fg" id="progressRing" stroke-dasharray="78, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                                <text x="18" y="20.35" class="ring-percent" id="progressText">78%</text>
+                            </svg>
+                        </div>
+                        <div class="progress-details">
+                            <span class="progress-subtitle">ACTIVE CURRICULUM</span>
+                            <h4 class="progress-title">Neural Networks 101</h4>
+                            <p class="progress-desc">Module 4: Backpropagation</p>
+                        </div>
+                    </div>
+
+                    <!-- Floating Widget 3: Live Discussion / Student Stream -->
+                    <div class="floating-widget widget-chat glass-panel" id="widgetChatList">
+                        <div class="widget-header">
+                            <span class="widget-dot coral-dot"></span>
+                            <span>Live Classroom Feed</span>
+                        </div>
+                        <div class="chat-scroller" id="chatScroller">
+                            <div class="chat-message-item">
+                                <span class="chat-user">Aisha Malik:</span>
+                                <span class="chat-text">Is the learning rate adjustable in real-time?</span>
+                            </div>
+                            <div class="chat-message-item">
+                                <span class="chat-user">Zain Ahmad:</span>
+                                <span class="chat-text">Yes Aisha, optimizer handles it dynamically.</span>
+                            </div>
+                            <div class="chat-message-item">
+                                <span class="chat-user">Sarah K.:</span>
+                                <span class="chat-text">Fascinating model visualizations! 🤩</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Floating Widget 4: Active Speaker Indicator -->
+                    <div class="floating-widget widget-speaker glass-panel">
+                        <div class="speaker-wave">
+                            <span class="wave-bar"></span>
+                            <span class="wave-bar"></span>
+                            <span class="wave-bar"></span>
+                            <span class="wave-bar"></span>
+                        </div>
+                        <div class="speaker-details">
+                            <span class="speaker-name">Dr. Sarah Mitchell</span>
+                            <span class="speaker-status">Instructor (Speaking)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <!-- Bottom Features & Analytics Sandbox -->
+        <section class="dashboard-sandbox">
+            <div class="sandbox-header">
+                <h2>Interactive Workspace Tools</h2>
+                <div class="tabs-control glass-panel">
+                    <button class="tab-btn active" data-tab="sentiment">Sentiment Mapping</button>
+                    <button class="tab-btn" data-tab="attendance">Participation</button>
+                    <button class="tab-btn" data-tab="nodes">Synaptic Node Network</button>
+                </div>
+            </div>
+            
+            <div class="sandbox-body glass-panel">
+                <!-- Tab 1: Sentiment Mapping -->
+                <div class="tab-content active" id="tab-sentiment">
+                    <div class="sentiment-dashboard">
+                        <div class="sentiment-metrics">
+                            <div class="metric-card glass-panel">
+                                <div class="metric-val text-gradient-teal" id="valAttention">92%</div>
+                                <div class="metric-lbl">Attention Span</div>
+                            </div>
+                            <div class="metric-card glass-panel">
+                                <div class="metric-val text-gradient-coral" id="valComprehension">87%</div>
+                                <div class="metric-lbl">Comprehension</div>
+                            </div>
+                            <div class="metric-card glass-panel">
+                                <div class="metric-val text-gradient-teal" id="valInteraction">4.8k</div>
+                                <div class="metric-lbl">Live Interactions/min</div>
+                            </div>
+                        </div>
+                        <div class="sentiment-visualization">
+                            <div class="bar-chart-row">
+                                <span class="row-label">Highly Engaged</span>
+                                <div class="bar-outer"><div class="bar-inner bar-teal" style="width: 75%"></div></div>
+                                <span class="row-pct">75%</span>
+                            </div>
+                            <div class="bar-chart-row">
+                                <span class="row-label">Puzzled / Asking Questions</span>
+                                <div class="bar-outer"><div class="bar-inner bar-coral" style="width: 18%"></div></div>
+                                <span class="row-pct">18%</span>
+                            </div>
+                            <div class="bar-chart-row">
+                                <span class="row-label">In breakout groups</span>
+                                <div class="bar-outer"><div class="bar-inner bar-teal" style="width: 7%"></div></div>
+                                <span class="row-pct">7%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Tab 2: Attendance & Participation -->
+                <div class="tab-content" id="tab-attendance">
+                    <div class="participation-list">
+                        <div class="student-row">
+                            <div class="student-info">
+                                <div class="student-status-dot active"></div>
+                                <span>Aisha Malik</span>
+                            </div>
+                            <span class="student-stat">12 questions asked | 98% Attention</span>
+                        </div>
+                        <div class="student-row">
+                            <div class="student-info">
+                                <div class="student-status-dot active"></div>
+                                <span>Zain Ahmad</span>
+                            </div>
+                            <span class="student-stat">8 questions asked | 94% Attention</span>
+                        </div>
+                        <div class="student-row">
+                            <div class="student-info">
+                                <div class="student-status-dot active"></div>
+                                <span>Sarah K.</span>
+                            </div>
+                            <span class="student-stat">15 questions asked | 100% Attention</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Tab 3: Synaptic Node Network -->
+                <div class="tab-content" id="tab-nodes">
+                    <div class="nodes-canvas-container">
+                        <div class="network-node node-instructor" style="top: 50%; left: 50%;">
+                            <span class="node-label">Mitchell (Host)</span>
+                        </div>
+                        <div class="network-node node-student" style="top: 20%; left: 30%;">
+                            <span class="node-label">Aisha</span>
+                        </div>
+                        <div class="network-node node-student" style="top: 25%; left: 75%;">
+                            <span class="node-label">Zain</span>
+                        </div>
+                        <div class="network-node node-student" style="top: 80%; left: 25%;">
+                            <span class="node-label">Sarah</span>
+                        </div>
+                        <div class="network-node node-student" style="top: 75%; left: 70%;">
+                            <span class="node-label">Haris</span>
+                        </div>
+                        <!-- Decorative SVG connections -->
+                        <svg class="nodes-lines" viewBox="0 0 100 100" preserveAspectRatio="none">
+                            <line x1="50" y1="50" x2="30" y2="20" stroke="rgba(20, 184, 166, 0.4)" stroke-width="0.5" stroke-dasharray="2, 2" />
+                            <line x1="50" y1="50" x2="75" y2="25" stroke="rgba(20, 184, 166, 0.4)" stroke-width="0.5" stroke-dasharray="2, 2" />
+                            <line x1="50" y1="50" x2="25" y2="80" stroke="rgba(244, 63, 94, 0.4)" stroke-width="0.5" stroke-dasharray="2, 2" />
+                            <line x1="50" y1="50" x2="70" y2="75" stroke="rgba(20, 184, 166, 0.4)" stroke-width="0.5" stroke-dasharray="2, 2" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Live Class Interactive Join Modal -->
+        <div class="modal-overlay" id="joinModal">
+            <div class="modal-content glass-panel">
+                <button class="modal-close" id="modalCloseBtn">&times;</button>
+                <h3 class="modal-title">Connecting to <span class="text-gradient-teal">Neural Networks 101</span></h3>
+                <div class="modal-status-loader">
+                    <div class="loader-spinner"></div>
+                    <p class="loader-text">Securing encrypted streaming channel...</p>
+                </div>
+                <div class="modal-details">
+                    <p><strong>Campus Node:</strong> New Warburton, Gujranwala</p>
+                    <p><strong>Instructor:</strong> Dr. Sarah Mitchell</p>
+                    <p><strong>Students Connected:</strong> 42 Online</p>
+                </div>
+                <div class="modal-actions">
+                    <button class="btn btn-primary" id="btnEnterRoom">Enter Classroom</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+</body>
+</html>
